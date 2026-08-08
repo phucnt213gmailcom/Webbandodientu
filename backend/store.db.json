@@ -1,0 +1,227 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2a$10$lOsJYSLGjj0bPirCUdy9ZuFtL/GnPpFYfWQoNMmxxMx1eVA2YXBaW",
+      "ho": "Admin",
+      "ten": "System",
+      "email": "admin@phonestore.vn",
+      "role": "admin",
+      "is_active": 1,
+      "created_at": "2026-07-21T06:36:09.053Z",
+      "updated_at": "2026-07-21T06:36:09.055Z"
+    },
+    {
+      "id": 2,
+      "username": "testuser",
+      "password": "$2a$10$8.N5qn91olScCt8MTXOTzeSod4MX.PnokIn9Nod9B2U7wNGXTdq.6",
+      "ho": "Nguyễn",
+      "ten": "Văn A",
+      "email": "test@example.com",
+      "role": "user",
+      "is_active": 1,
+      "created_at": "2026-07-21T06:36:09.119Z",
+      "updated_at": "2026-07-21T06:36:09.119Z"
+    },
+    {
+      "id": 3,
+      "username": "newuser",
+      "password": "$2a$10$jAfcrOGjIet6jePVuZ1.p.8aaEODj5HMVRo9tBGxPRrYV3RFQh1Qa",
+      "ho": "Nguyen",
+      "ten": "Van B",
+      "email": "new@test.com",
+      "role": "user",
+      "is_active": 1,
+      "created_at": "2026-07-21T06:56:09.013Z",
+      "updated_at": "2026-07-21T06:56:09.013Z"
+    },
+    {
+      "id": 4,
+      "username": "testuser2",
+      "password": "$2a$10$A9HxCPIMAVq/3h4HntP3wem7uUq.rEMsMefK7dNywhko2ovOjoV7q",
+      "ho": "Phan",
+      "ten": "Van C",
+      "email": "test2@test.com",
+      "role": "user",
+      "is_active": 1,
+      "created_at": "2026-07-21T06:56:31.618Z",
+      "updated_at": "2026-07-21T06:56:31.618Z"
+    },
+    {
+      "id": 5,
+      "username": "minhanh123",
+      "password": "$2a$10$ATISMGijn6FHRNWDIF5GaedWyxk4UDjJSBUcTKY3KtHEy557Wcb8S",
+      "ho": "nguyễn ",
+      "ten": "minh",
+      "email": "minhanh@gmail.com",
+      "role": "user",
+      "is_active": 1,
+      "created_at": "2026-07-21T07:00:44.397Z",
+      "updated_at": "2026-07-21T07:00:44.397Z"
+    }
+  ],
+  "products": [
+    {
+      "masp": "IP15PM",
+      "name": "iPhone 15 Pro Max 256GB",
+      "img": "img/products/iphone-15-pro-max.png",
+      "price": 33990000,
+      "star": 5,
+      "rateCount": 128,
+      "promo_name": "giareonline",
+      "promo_value": "31990000"
+    },
+    {
+      "masp": "IP15P",
+      "name": "iPhone 15 Pro 128GB",
+      "img": "img/products/iphone-15-pro.png",
+      "price": 27990000,
+      "star": 5,
+      "rateCount": 95,
+      "promo_name": "giareonline",
+      "promo_value": "26490000"
+    },
+    {
+      "masp": "IP15",
+      "name": "iPhone 15 128GB",
+      "img": "img/products/iphone-15.png",
+      "price": 19990000,
+      "star": 4,
+      "rateCount": 156,
+      "promo_name": "giareonline",
+      "promo_value": "18990000"
+    },
+    {
+      "masp": "IP14PM",
+      "name": "iPhone 14 Pro Max 128GB",
+      "img": "img/products/iphone-14-pro-max.png",
+      "price": 25990000,
+      "star": 4,
+      "rateCount": 89,
+      "promo_name": "",
+      "promo_value": ""
+    },
+    {
+      "masp": "IP14",
+      "name": "iPhone 14 128GB",
+      "img": "img/products/iphone-14.png",
+      "price": 16990000,
+      "star": 4,
+      "rateCount": 203,
+      "promo_name": "giareonline",
+      "promo_value": "15990000"
+    },
+    {
+      "masp": "SS24U",
+      "name": "Samsung Galaxy S24 Ultra",
+      "img": "img/products/samsung-s24-ultra.png",
+      "price": 28990000,
+      "star": 5,
+      "rateCount": 112,
+      "promo_name": "giareonline",
+      "promo_value": "26990000"
+    },
+    {
+      "masp": "SS24P",
+      "name": "Samsung Galaxy S24+",
+      "img": "img/products/samsung-s24-plus.png",
+      "price": 21990000,
+      "star": 4,
+      "rateCount": 78,
+      "promo_name": "",
+      "promo_value": ""
+    },
+    {
+      "masp": "SS24",
+      "name": "Samsung Galaxy S24",
+      "img": "img/products/samsung-s24.png",
+      "price": 17990000,
+      "star": 4,
+      "rateCount": 145,
+      "promo_name": "giareonline",
+      "promo_value": "16990000"
+    },
+    {
+      "masp": "OPF",
+      "name": "OPPO Find X7 Ultra",
+      "img": "img/products/oppo-find-x7.png",
+      "price": 24990000,
+      "star": 4,
+      "rateCount": 67,
+      "promo_name": "",
+      "promo_value": ""
+    },
+    {
+      "masp": "OPR",
+      "name": "OPPO Reno 11 Pro",
+      "img": "img/products/oppo-reno-11-pro.png",
+      "price": 11990000,
+      "star": 3,
+      "rateCount": 89,
+      "promo_name": "giareonline",
+      "promo_value": "10990000"
+    },
+    {
+      "masp": "X14",
+      "name": "Xiaomi 14 Pro",
+      "img": "img/products/xiaomi-14-pro.png",
+      "price": 17990000,
+      "star": 4,
+      "rateCount": 56,
+      "promo_name": "",
+      "promo_value": ""
+    },
+    {
+      "masp": "XR13",
+      "name": "Xiaomi Redmi Note 13 Pro+",
+      "img": "img/products/xiaomi-redmi-note-13-pro+.png",
+      "price": 8990000,
+      "star": 4,
+      "rateCount": 234,
+      "promo_name": "giareonline",
+      "promo_value": "7990000"
+    },
+    {
+      "masp": "GGP8P",
+      "name": "Google Pixel 8 Pro",
+      "img": "img/products/google-pixel-8-pro.png",
+      "price": 21990000,
+      "star": 4,
+      "rateCount": 45,
+      "promo_name": "",
+      "promo_value": ""
+    },
+    {
+      "masp": "GGP8",
+      "name": "Google Pixel 8",
+      "img": "img/products/google-pixel-8.png",
+      "price": 16990000,
+      "star": 4,
+      "rateCount": 62,
+      "promo_name": "giareonline",
+      "promo_value": "15990000"
+    },
+    {
+      "masp": "ON12",
+      "name": "OnePlus 12",
+      "img": "img/products/oneplus-12.png",
+      "price": 19990000,
+      "star": 4,
+      "rateCount": 34,
+      "promo_name": "",
+      "promo_value": ""
+    }
+  ],
+  "orders": [],
+  "order_items": [],
+  "cart": [
+    {
+      "id": 1784616991759,
+      "user_id": 2,
+      "product_id": "IP15PM",
+      "quantity": 3,
+      "added_date": "2026-07-30T16:54:55.971Z"
+    }
+  ]
+}

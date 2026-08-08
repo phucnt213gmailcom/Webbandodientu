@@ -1,0 +1,30 @@
+.body-tuyendung{
+	margin: 50px ;
+	width: 90%;
+}
+.tuyendung-header{
+	height: 40px;
+	font-weight: bold;
+	line-height: 40px;
+	padding-left: 10px;
+	background: pink;
+}
+.tuyendung-info{
+	margin: 10px;
+}
+.tieude{
+	color: #0C9;
+	text-align: center;
+	font-size: 28px;
+}
+.tuyendung-noidung{
+	margin:10px 0 15px 25px;
+}
+ul li span{
+	font-weight: bold;
+	color: red;
+}
+.body-tuyendung { color: #4c5169; }
+.tuyendung-header { background: linear-gradient(135deg, #5c5bd2, #8d72f5); color: #fff; border-radius: 10px; }
+.tieude { color: #241b7e; }
+ul li span { color: #5c5bd2; }

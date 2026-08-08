@@ -1,0 +1,58 @@
+table {
+	border-collapse: collapse;
+	margin: 50px;
+	width: 90%;
+	height: 100%;
+	font-size: 14px;
+}
+
+td a {
+	display: block;
+	margin-left: 5px;
+	padding: 10px 0;
+	transition-duration: .2s; 
+}
+
+td a:hover {
+	color: red;
+	margin-left: 10px;
+	text-decoration: underline;
+}
+
+/* những tr chẵn sẽ có màu khác */
+tr:nth-of-type(even) {background-color: #e6e4e4;}
+
+.header-table marquee {
+	height: 60px;
+	line-height: 60px;
+	text-align: center;
+	font-size: 25px;
+	font-weight: bold;
+	background: linear-gradient(135deg, #5c5bd2, #8d72f5);
+	color: #fff;
+}
+
+.col1 {
+	text-align: center;
+	width: 3%;
+	height: 30px;
+}
+
+.col2 {
+	padding-left: 10px;
+	width: 52%;
+}
+
+.col3 {
+	padding-left: 10px;
+	width: 20%
+}
+
+.col4 {
+	padding-left: 20px;
+	width: 15%;
+}
+.baohanh-page, .header-table { color: #4c5169; }
+td a { color: #241b7e; }
+td a:hover { color: #5c5bd2; }
+tr:nth-of-type(even) { background-color: #f8f8fb; }

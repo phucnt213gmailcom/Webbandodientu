@@ -1,0 +1,72 @@
+.body-lienhe{
+	margin: 30px 50px 50px 50px;
+	width: 90%;
+
+}
+.lienhe-header{
+	height: 40px;
+	font-weight: bold;
+	line-height: 40px;
+	padding-left: 10px;
+	background: linear-gradient(135deg, #5c5bd2, #8d72f5);
+	color: #fff;
+	border-radius: 10px;
+}
+.lienhe-info{
+	margin: 20px auto 0; 
+	display: inline-block;
+	width: 100%;
+}
+.info-left{
+	float: left;
+	width: 48%;
+}
+.info-right {
+	float: right;
+	width: 48%;	
+}
+iframe {
+	border: 1px solid gray;
+}
+.guithongtin {
+	width: 45%;
+	float: left;
+}
+.thongtinnhom{
+	width: 50%;
+	float: right;
+}
+table{	
+	margin-top: 10px;
+	height: 20px;
+}
+table input{
+	padding: 5px;
+}
+table button{
+	padding: 5px;
+	cursor: pointer;
+	background: #FFF;
+	border: 1px solid #5c5bd2;
+	border-radius: 6px;
+}
+table button:hover{
+	background: #5c5bd2;
+	color: #fff;
+}
+.thongtinnhom table{
+	border-collapse: collapse;
+	margin-top: 20px;
+}
+.thongtinnhom table td,th{
+	border: 1px solid #d6d7eb;	
+	height: 30px;
+	padding: 3px;
+	text-align: center;
+}
+.body-lienhe { color: #4c5169; }
+.lienhe-info h2, .lienhe-info h3 { color: #241b7e; }
+.lienhe-info a { color: #5c5bd2; }
+.lienhe-info input, .lienhe-info textarea { border: 1px solid #d6d7db; border-radius: 6px; }
+/* những tr chẵn sẽ có màu khác */
+.thongtinnhom tr:nth-of-type(even) {background-color: #f2f2f2;}

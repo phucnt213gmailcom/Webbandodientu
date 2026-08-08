@@ -1,0 +1,646 @@
+/* https://www.w3schools.com/css/tryit.asp?filename=trycss_table_fancy */
+.listSanPham {
+	margin: 50px auto;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.cart-page {
+    width: min(1200px, calc(100% - 60px));
+    margin: 40px auto;
+    padding: 0 12px;
+}
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 22px 26px;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 14px 36px rgba(42, 66, 110, 0.08);
+    margin-bottom: 28px;
+    border: 1px solid rgba(22, 45, 86, 0.08);
+}
+
+.page-heading i {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    color: #1d2f57;
+    background: #eef3ff;
+    font-size: 1.15rem;
+}
+
+.page-heading h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1b264d;
+}
+
+.cart-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.9fr) 0.85fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.cart-items {
+    display: grid;
+    gap: 18px;
+}
+
+.cart-item-card {
+    display: flex;
+    gap: 18px;
+    padding: 24px;
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: 0 20px 50px rgba(39, 69, 136, 0.05);
+    align-items: center;
+    border: 1px solid rgba(58, 88, 147, 0.08);
+}
+
+.cart-item-thumb {
+    width: 110px;
+    min-width: 110px;
+    aspect-ratio: 1 / 1;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #f3f5ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-item-thumb img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.cart-item-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.cart-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.cart-item-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1d2f57;
+    text-decoration: none;
+}
+
+.cart-item-name:hover {
+    text-decoration: underline;
+}
+
+.cart-item-meta {
+    color: #4f5f7f;
+    font-size: 0.95rem;
+    margin-top: 6px;
+}
+
+.cart-item-price {
+    font-weight: 700;
+    color: #2d7dd2;
+    text-align: right;
+}
+
+.cart-item-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.cart-item-total {
+    color: #1b264d;
+    font-weight: 700;
+}
+
+.cart-item-card .button.remove-item {
+    border: none;
+    background: rgba(225, 63, 79, 0.12);
+    color: #d43d51;
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+}
+
+.cart-item-card .button.remove-item:hover {
+    background: #ffd8d8;
+}
+
+.cart-item-card .soluong {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #dbe1ef;
+    border-radius: 12px;
+    padding: 6px 8px;
+    background: #f7f9ff;
+}
+
+.cart-item-card .soluong button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 10px;
+    background: #e2e9ff;
+    color: #2c4db8;
+    cursor: pointer;
+}
+
+.cart-item-card .soluong input {
+    width: 52px;
+    text-align: center;
+    border: none;
+    background: transparent;
+    font-weight: 700;
+}
+
+.cart-summary {
+    position: sticky;
+    top: 120px;
+}
+
+.summary-card {
+    padding: 26px;
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: 0 18px 40px rgba(61, 80, 141, 0.08);
+    border: 1px solid rgba(61, 80, 141, 0.08);
+}
+
+.summary-card h2 {
+    margin: 0 0 18px;
+    font-size: 1.4rem;
+    color: #142144;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f3fb;
+    color: #4c5a7d;
+}
+
+.summary-row.total {
+    border-bottom: none;
+    margin-top: 12px;
+    color: #1c2d51;
+    font-size: 1.05rem;
+}
+
+.summary-card .button.checkout {
+    margin-top: 22px;
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    background: linear-gradient(135deg, #6f64ff, #3b72f8);
+    color: white;
+    font-size: 1rem;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.summary-card .continue-shopping {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 16px;
+    color: #3b72f8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.checkout-form {
+    display: none;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #edf0f7;
+}
+
+.checkout-form.is-visible {
+    display: block;
+}
+
+.checkout-form h3 {
+    margin: 0 0 16px;
+    color: #142144;
+    font-size: 1.1rem;
+}
+
+.checkout-form label {
+    display: block;
+    margin: 12px 0 6px;
+    color: #344365;
+    font-weight: 600;
+    font-size: .92rem;
+}
+
+.checkout-form label span {
+    color: #d32f2f;
+}
+
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #dbe1ef;
+    border-radius: 10px;
+    color: #1b264d;
+    font: inherit;
+    resize: vertical;
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus,
+.checkout-form select:focus {
+    outline: none;
+    border-color: #5d72ed;
+    box-shadow: 0 0 0 3px rgba(93, 114, 237, .12);
+}
+
+.checkout-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.checkout-form-actions button {
+    flex: 1;
+    padding: 11px 8px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.payment-success-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: rgba(20, 33, 68, .55);
+}
+
+.payment-success-bill {
+    position: relative;
+    width: min(500px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 22px;
+    background: #fff;
+    box-shadow: 0 24px 70px rgba(20, 33, 68, .3);
+    text-align: center;
+}
+
+.bill-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    border: 0;
+    background: none;
+    color: #8a94aa;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.success-icon {
+    display: grid;
+    place-items: center;
+    width: 62px;
+    height: 62px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: #d9f8e8;
+    color: #17a866;
+    font-size: 30px;
+}
+
+.payment-success-bill h2 {
+    margin: 0;
+    color: #168b56;
+}
+
+.bill-status {
+    margin: 8px 0 20px;
+    color: #63708d;
+}
+
+.bill-info, .bill-detail {
+    text-align: left;
+    color: #4b5874;
+    font-size: .92rem;
+    line-height: 1.6;
+}
+
+.bill-info p { margin: 4px 0; }
+
+.bill-items {
+    margin: 16px 0;
+    padding: 10px 0;
+    border-top: 1px solid #edf0f7;
+    border-bottom: 1px solid #edf0f7;
+}
+
+.bill-item, .bill-total {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 7px 0;
+    text-align: left;
+}
+
+.bill-total {
+    color: #1b264d;
+    font-size: 1.1rem;
+}
+
+.bill-total strong { color: #d43d51; }
+
+.bill-done { width: 100%; margin-top: 12px; padding: 12px; border: 0; border-radius: 10px; background: #3b72f8; color: white; cursor: pointer; }
+
+.checkout-cancel {
+    border: 1px solid #dbe1ef;
+    background: #f7f9ff;
+    color: #4c5a7d;
+}
+
+.checkout-submit {
+    border: none;
+    background: linear-gradient(135deg, #6f64ff, #3b72f8);
+    color: #fff;
+}
+
+.summary-card .continue-shopping i {
+    margin-right: 8px;
+}
+
+.cart-empty {
+    padding: 40px 28px;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 18px 40px rgba(47, 65, 130, 0.08);
+    text-align: center;
+}
+
+.cart-empty h2 {
+    margin-bottom: 12px;
+    color: #d32f2f;
+}
+
+.cart-empty p {
+    color: #5f6c88;
+}
+
+@media (max-width: 980px) {
+    .cart-content {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-summary {
+        position: static;
+    }
+}
+
+@media (max-width: 640px) {
+    .page-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-item-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cart-item-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+/* thêm border và padding cho th */
+.listSanPham th {
+    border: 1px solid #ddd;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: #4CAF50;
+    color: white;
+}
+.listSanPham td {
+    border: 1px solid #ddd;
+}
+
+/* Đổi màu button khi hover vào tr */
+.listSanPham tr:hover td button {
+    background-color: rgb(176, 212, 177)
+}
+
+/* Canh giữa cho cột stt và th */
+.listSanPham tr td:first-child, .listSanPham tr th {
+	text-align: center;
+}
+
+/* những tr chẵn sẽ có màu khác */
+.listSanPham tr:nth-of-type(even) {background-color: #f2f2f2;}
+
+/* Dòng tổng tiền thanh toán sẽ có màu đậm hơn */
+.listSanPham tr:not(:last-child):hover {background-color: #e5e2e2;}
+
+/* Last child là dòng tổng tiền */
+.listSanPham tr:last-child { background-color: #aaa; }
+
+/* Số lượng */
+.listSanPham .soluong {
+    text-align: center;
+}
+.listSanPham .soluong button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: transparent; 
+}
+.listSanPham .soluong button:hover {
+    background-color: #4CAF50; 
+}
+.listSanPham .soluong input {
+    border: none;
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    font-size: 1em;
+    font-weight: bold;
+    text-align: center;
+    width: 5em;
+    height: 2em;
+}
+
+/* Link sản phẩm */
+.noPadding {
+    padding: 0 0 0 10px;
+    line-height: 2.5em;
+}
+.listSanPham td a {
+    display: block;
+    position: relative;
+    padding: 5px 0;
+}
+.listSanPham td a:hover {
+    text-decoration: underline;
+}
+
+/* Hình ảnh sản phẩm */
+.imgHide img {
+    position: absolute;
+    right: -130px;
+    width: 150px;
+    height: 0;
+    border-radius: 10px;
+    transition-duration: .1s;
+}
+.imgHide a:hover img {
+    height: 150px;
+}
+
+/* Cột Giá tiền canh lề phải */
+.alignRight {
+    text-align: right;
+    padding-right: 30px;  
+}
+
+
+
+/* Nút xóa */
+.fa-trash {
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    color: #999;
+    cursor: pointer;
+    transition-duration: .2s;
+}
+
+.fa-trash:hover {
+    color: red;
+    transform: scale(1.5)
+}
+
+/* Banner thanh toán */
+.giohang-banner {
+    width: calc(100% - 80px);
+    max-width: 1200px;
+    margin: 30px auto 20px;
+}
+.payment-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    border: 2px solid #2a9df4;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #ffffff 0%, #f7fbff 100%);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+.payment-card__preview {
+    min-width: 180px;
+    height: 120px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #2a9df4, #0d71d6);
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: inset 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+.preview-chip {
+    width: 55px;
+    height: 40px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.preview-chip i {
+    font-size: 1.25em;
+}
+.preview-lines span {
+    display: block;
+    height: 8px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    margin-top: 8px;
+}
+.payment-card__info {
+    flex: 1;
+}
+.payment-card__info h2 {
+    margin: 0 0 8px;
+    font-size: 1.8em;
+    color: #084a8f;
+}
+.payment-card__info p {
+    margin: 0 0 12px;
+    color: #4a586e;
+}
+.payment-card__info ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #3e516d;
+}
+.payment-card__info ul li {
+    margin-bottom: 8px;
+}
+
+/* Nút thanh toán */
+.thanhtoan {
+    font-size: 1.5em;
+    padding: 10px 15px;
+    font-weight: bold;
+    background-color: rgb(197, 223, 199);
+    cursor: pointer;
+    transition-duration: .2s;
+}
+.thanhtoan:hover {
+    background-color: #4CAF50; 
+}
+
+.xoaHet {
+    border: none;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+.xoaHet:hover {
+    background-color: rgb(224, 65, 65);
+}

@@ -1,0 +1,19 @@
+.page-gt {
+	width: 80%;
+	margin: 50px 0 150px 100px;
+}
+
+.page-header {
+	height: 40px;
+	background: pink;
+	line-height: 40px;
+	padding-left: 10px;
+}
+
+.page-info {
+	font-size: 15px;
+	margin-top: 20px;
+}
+.page-gt { color: #4c5169; }
+.page-header { background: linear-gradient(135deg, #5c5bd2, #8d72f5); color: #fff; border-radius: 10px; }
+.page-info h2, .page-info h3 { color: #241b7e; }

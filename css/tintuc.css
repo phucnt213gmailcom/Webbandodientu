@@ -1,0 +1,33 @@
+.body-tintuc{
+	margin: 70px 50px 50px 90px;
+	width: 80%;
+	
+	
+}
+.tintuc-info{
+	height: 170px;
+	border-bottom: 1px solid #FCF;
+	margin-top: 5px;
+
+}
+.tintuc-info img{
+	border: 1px solid gray;
+	float: left;
+	margin-right: 10px;
+	padding:5px;
+	border-radius: 5px;
+	height:148px;
+	width:224px;
+}
+.tintuc-info a:hover{
+	color: #666;
+}
+.tintuc-info h5{
+	font-weight: 100;
+	font-style: italic;
+	color: gray;
+}
+.body-tintuc { color: #4c5169; }
+.tintuc-info { border-bottom-color: #e5e7f2; padding: 14px 0; }
+.tintuc-info h2, .tintuc-info h3, .tintuc-info a { color: #241b7e; }
+.tintuc-info a:hover { color: #5c5bd2; }
